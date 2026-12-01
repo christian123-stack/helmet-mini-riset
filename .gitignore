@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/README.md
+!/helmet_flutter/
+!/helmet_flutter/**
+!/helmet_backend/
+!/helmet_backend/**
+**/.env
+**/.env.*
+**/build/
+**/*.apk
